@@ -8,10 +8,10 @@ Busco prácticas en desarrollo web. 📩 juancamilocosf@gmail.com
 **[Minigram](https://github.com/juankei/minigram)**: red social tipo Instagram  
 Angular/Ionic · PostgreSQL · Docker Compose · autenticación con tokens
 
-**[Gestión hotelera](https://github.com/juankei/gestion-hotel)**: práctica final de DAW  
+**[Gestión hotelera](https://github.com/juankei/gestion_hotelera)**: práctica final de DAW  
 Spring Boot · Spring Security (roles) · API REST · Thymeleaf
 
-**[Mallorca City FC](https://github.com/juankei/mallorca-city-fc)**: gestión de un equipo de fútbol  
+**[Futbol Manager](https://github.com/juankei/futbol-manager.git)**: gestión de un equipo de fútbol  
 Angular · componentes · servicios · rutas
 
 ## 🛠️ Tecnologías que uso
