@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hola, soy Juan Camilo Cárdenas 👋
 
-<!--
-**juankei/juankei** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de 2º de **Desarrollo de Aplicaciones Web (DAW)** en Palma, Mallorca.
+Busco prácticas en desarrollo web. 📩 juancamilocosf@gmail.com
 
-Here are some ideas to get you started:
+## 🚀 Proyectos destacados
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Minigram](https://github.com/juankei/minigram)**: red social tipo Instagram  
+Angular/Ionic · PostgreSQL · Docker Compose · autenticación con tokens
+
+**[Gestión hotelera](https://github.com/juankei/gestion-hotel)**: práctica final de DAW  
+Spring Boot · Spring Security (roles) · API REST · Thymeleaf
+
+**[Mallorca City FC](https://github.com/juankei/mallorca-city-fc)**: gestión de un equipo de fútbol  
+Angular · componentes · servicios · rutas
+
+## 🛠️ Tecnologías que uso
+Angular · TypeScript · Java · Spring Boot · PostgreSQL · Docker · Git · JUnit 5
+
+## 🙋 Sobre mí
+Antes de DAW hice SMX y trabajé en soporte técnico, así que también me muevo bien
+con sistemas, redes y resolución de incidencias.
