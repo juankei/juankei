@@ -1,9 +1,9 @@
-# Hola, soy Juan Camilo Cárdenas 👋
+# Hola, soy Juan Camilo Cárdenas
 
 Estudiante de 2º de **Desarrollo de Aplicaciones Web (DAW)** en Palma, Mallorca.
-Busco prácticas en desarrollo web. 📩 juancamilocosf@gmail.com
+Busco prácticas en desarrollo web. juancamilocosf@gmail.com
 
-## 🚀 Proyectos destacados
+## Proyectos destacados
 
 **[Dino Clicker](https://github.com/juankei/cliker)**: juego de disparos con 5 niveles y tienda de poderes · [🎮 Jugar](https://cliker-rekt.onrender.com)  
 Ionic · Angular · TypeScript · desplegado en Render
@@ -17,9 +17,10 @@ Spring Boot · Spring Security (roles) · API REST · Thymeleaf
 **[Futbol Manager](https://github.com/juankei/futbol-manager.git)**: gestión de un equipo de fútbol  
 Angular · componentes · servicios · rutas
 
-## 🛠️ Tecnologías que uso
+## Tecnologías que uso
 Angular · TypeScript · Java · Spring Boot · PostgreSQL · Docker · Git · JUnit 5
 
-## 🙋 Sobre mí
-Antes de DAW hice SMX y trabajé en soporte técnico, así que también me muevo bien
-con sistemas, redes y resolución de incidencias.
+## Sobre mí
+- CFGS Desarrollo de Aplicaciones Web (DAW), en curso
+- CFGM Sistemas Microinformáticos y Redes (SMX)
+- Experiencia en soporte técnico y gestión de incidencias
