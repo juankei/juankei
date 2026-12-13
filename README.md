@@ -5,6 +5,9 @@ Busco prácticas en desarrollo web. 📩 juancamilocosf@gmail.com
 
 ## 🚀 Proyectos destacados
 
+**[Dino Clicker](https://github.com/juankei/cliker)**: juego de disparos con 5 niveles y tienda de poderes · [🎮 Jugar](https://cliker-rekt.onrender.com)  
+Ionic · Angular · TypeScript · desplegado en Render
+
 **[Minigram](https://github.com/juankei/minigram)**: red social tipo Instagram  
 Angular/Ionic · PostgreSQL · Docker Compose · autenticación con tokens
 
